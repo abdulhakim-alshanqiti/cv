@@ -7,7 +7,7 @@
     "image": "/avatar.png",
     "email": "info@abdulhakim-alshanqiti.sa",
     "url": "https://abdulhakim-alshanqiti.sa",
-    "summary": "Born in 2003, I primarily work with C# and Typescript for full-stack development, and enjoy learining about various technologies like React",
+    "summary": "Born in 2003, I primarily work with C# and Typescript for full-stack development, and enjoy learning about various technologies like React",
     "theme": "default",
     "location": {
       "address": "Fath Dist",
@@ -38,7 +38,7 @@
       "isActive": true,
       "description": "Built some open source to practice Windows Forms Desktop Development with C#",
       "highlights": [
-        "✨ Built A Tick-Tack-Toe Game",
+        "✨ Built A Tic-Tac-Toe Game",
         "🎯 Built A Simple Notebook App",
         "🚀 Built An Order Calculation For Pizza "
       ],
